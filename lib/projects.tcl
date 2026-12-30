@@ -534,8 +534,6 @@ db_multirow -extend { item_url customer_url category_select earliest_finish_date
 
     set item_url [export_vars -base "${base_url}one" {project_item_id}]
 
-    ds_comment "$base_url :: $item_url :: $package_id"
-    
     # root CR folder
     set root_folder [pm::util::get_root_folder -package_id $package_id]
     
